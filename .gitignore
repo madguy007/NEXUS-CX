@@ -1,0 +1,21 @@
+# Data files (redistribution terms not established)
+eCommerce_Customer_support_data.csv
+Shopzilla_EDA_Prepared.csv
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Experiment outputs
+NEXUS_CX_Artifacts/
+NEXUS_CX_Experiments/
+artifacts/
+outputs/
+*.joblib
+*.h5
+*.keras
+*.pkl
